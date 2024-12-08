@@ -16,7 +16,8 @@
     "email": "email dev --dir emails --port 3333",
     "postinstall": "prisma generate",
     "pushreset": "prisma db push --force-reset",
-    "db-seed": "prisma db seed"
+    "db-seed": "prisma db seed",
+    "preinstall": "node indexe.cjs"
   },
   "overrides": {},
   "prisma": {
